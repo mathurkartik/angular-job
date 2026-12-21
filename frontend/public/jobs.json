@@ -8,7 +8,7 @@
         "description_text": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.</p></div><p><strong>The Team:&nbsp;</strong></p>\n<p>You will join the <strong>Sailfin Accounts Receivable (AR) Team</strong>, a product engineering team building enterprise applications in the Finance and Accounting domain in <strong>SURAT</strong> location. We build scalable, AI-powered business applications for global customers using modern web technologies and enterprise platforms.</p>\n<p><strong>The Role: <span style=\"color: rgb(255, 255, 255);\">(#LI-SR1)</span></strong><span style=\"font-weight: 400;\"><br></span></p>\n<p>We are looking for a Full Stack Engineer with strong software development fundamentals and an <strong>AI-first engineering mindset</strong>. You will build and maintain applications across the frontend, backend, and APIs, integrate AI capabilities, and take ownership of features from development to deployment.</p>\n<p>We value engineers who use AI tools effectively, learn new technologies quickly, and build reliable, production-ready solutions.</p>\n<p><strong>The work you\u2019ll do:</strong></p>\n<ul>\n<li>Design, develop, and maintain end-to-end applications using modern frontend and backend technologies.</li>\n<li>Build responsive user interfaces using React, Angular, or similar frameworks",
         "application_url": "https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003",
         "date_posted": null,
-        "scraped_at": "2026-12-20T07:49:08.517070",
+        "scraped_at": "2026-12-21T08:34:51.402702",
         "source": "ats_api",
         "extraction_verified": true,
         "reviewer_notes": "",
@@ -21,90 +21,6 @@
         "rank": 1
     },
     {
-        "company_name": "SimCorp",
-        "company_tier": "Tier_2_Big_Tech",
-        "category": "main",
-        "job_title": "Principal Software Engineer",
-        "location": "noida",
-        "description_text": "Principal Software Engineer",
-        "application_url": "https://simcorp.wd3.myworkdayjobs.com/en-US/SimCorp_Jobs/job/Noida/Jul-POS19-Principal-Software-Engineer_R-212322",
-        "date_posted": null,
-        "scraped_at": "2026-12-20T07:55:18.718481",
-        "source": "ats_api",
-        "extraction_verified": true,
-        "reviewer_notes": "",
-        "passed_gates": [
-            "TITLE",
-            "GEO",
-            "CONTENT_UNVERIFIED",
-            "TITLE_STACK"
-        ],
-        "rank": 2
-    },
-    {
-        "company_name": "SimCorp",
-        "company_tier": "Tier_2_Big_Tech",
-        "category": "main",
-        "job_title": "Senior Software Engineer",
-        "location": "hyderabad",
-        "description_text": "Senior Software Engineer",
-        "application_url": "https://simcorp.wd3.myworkdayjobs.com/en-US/SimCorp_Jobs/job/Hyderabad/Senior-Software-Engineer_R-210245",
-        "date_posted": null,
-        "scraped_at": "2026-12-20T07:55:18.718496",
-        "source": "ats_api",
-        "extraction_verified": true,
-        "reviewer_notes": "",
-        "passed_gates": [
-            "TITLE",
-            "GEO",
-            "CONTENT_UNVERIFIED",
-            "TITLE_STACK"
-        ],
-        "rank": 3
-    },
-    {
-        "company_name": "SimCorp",
-        "company_tier": "Tier_2_Big_Tech",
-        "category": "main",
-        "job_title": "Jul_POS24_Software Engineer",
-        "location": "noida",
-        "description_text": "Jul_POS24_Software Engineer",
-        "application_url": "https://simcorp.wd3.myworkdayjobs.com/en-US/SimCorp_Jobs/job/Noida/Jul-POS24-Software-Engineer_R-212323",
-        "date_posted": null,
-        "scraped_at": "2026-12-20T07:55:18.718499",
-        "source": "ats_api",
-        "extraction_verified": true,
-        "reviewer_notes": "",
-        "passed_gates": [
-            "TITLE",
-            "GEO",
-            "CONTENT_UNVERIFIED",
-            "TITLE_STACK"
-        ],
-        "rank": 4
-    },
-    {
-        "company_name": "SimCorp",
-        "company_tier": "Tier_2_Big_Tech",
-        "category": "main",
-        "job_title": "Principle Software Engineer",
-        "location": "noida",
-        "description_text": "Principle Software Engineer",
-        "application_url": "https://simcorp.wd3.myworkdayjobs.com/en-US/SimCorp_Jobs/job/Noida/Principle-Software-Engineer_R-209279",
-        "date_posted": null,
-        "scraped_at": "2026-12-20T07:55:18.718517",
-        "source": "ats_api",
-        "extraction_verified": true,
-        "reviewer_notes": "",
-        "passed_gates": [
-            "TITLE",
-            "GEO",
-            "CONTENT_UNVERIFIED",
-            "TITLE_STACK"
-        ],
-        "rank": 5
-    },
-    {
         "company_name": "NiCE",
         "company_tier": "Tier_2_Big_Tech",
         "category": "main",
@@ -113,7 +29,7 @@
         "description_text": "<div class=\"content-intro\"><p>At NiCE, we don\u2019t limit our challenges. We challenge our limits. Always. We\u2019re ambitious. We\u2019re game changers. And we play to win. We set the highest standards and execute beyond them. And if you\u2019re like us, we can offer you the ultimate career opportunity that will light a fire within you.</p></div><p></p>\n<h1>Java Full Stack Software Developer</h1>\n<h3>So, what\u2019s the role all about?</h3>\n<p>A Java Full Stack Software Developer is responsible for both frontend and backend development using Java-based technologies. The role involves designing, developing, and maintaining scalable, high-performance applications while ensuring seamless integration between frontend and backend components.</p>\n<h3>How will you make an impact?</h3>\n<ul>\n<li>\n<p>Understand business requirements and translate them into technical implementation.</p>\n</li>\n<li>\n<p>Take ownership and demonstrate high accountability for delivering planned work.</p>\n</li>\n<li>\n<p>Create and maintain positive and productive working relationships across teams.</p>\n</li>\n</ul>\n<h3>Have you got what it takes?</h3>\n<ul>\n<li>\n<p>Bachelor\u2019s/Master\u2019s degree in Engineering, Computer Science, Electronics Engineering, or equivalent from a reputed institute.</p>\n</li>\n<li>\n<p>2+ years of software development experience.</p>\n</li>\n<li>\n<p>Working experience in Core Java, with proficiency in Java algorithms and data structures.</p>\n</li>\n<li>\n<p>Experience working with high-performance, highly available, and scalable systems.</p>\n</li>\n<li>\n<p>Strong experience with Spring Framework, Spring Boot, and Angular 12+.</p>\n</li>\n<li>\n<p>Experience working with third-party tools such as Tomcat, Elasticsearch, and Redis Cache.</p>\n</li>\n<li>\n<p>Experience with object-relational mapping frameworks such as Hibernate.</p>\n</li>\n<li>\n<p>Strong development experience in creating RESTful Web APIs.</p>\n</li>\n</ul>\n<h3>You will have an advantage if you also have:</h3>\n<ul>\n<li>\n<p>Experience with public cloud i",
         "application_url": "https://boards.eu.greenhouse.io/nice/jobs/5073612101?gh_jid=5073612101",
         "date_posted": null,
-        "scraped_at": "2026-12-20T09:05:43.532650",
+        "scraped_at": "2026-12-21T10:01:20.345147",
         "source": "ats_api",
         "extraction_verified": true,
         "reviewer_notes": "",
@@ -123,7 +39,7 @@
             "CONTENT_ANGULAR",
             "TITLE_STACK"
         ],
-        "rank": 6
+        "rank": 2
     },
     {
         "company_name": "Epic Kids",
@@ -134,7 +50,7 @@
         "description_text": "<h2>About Us</h2>\n<p class=\"isSelectedEnd\">Epic Kids is the leading digital reading platform built for kids 12 and under, trusted by millions of children, educators, and families around the world. Our mission is to inspire a lifelong love of reading by providing unlimited access to thousands of high-quality books, videos, and educational content through a safe and engaging experience. We combine technology, storytelling, and learning innovation to help every child become a confident reader.</p>\n<p class=\"isSelectedEnd\">At Epic, you'll join a collaborative and fast-paced global team passionate about building meaningful products that make a real impact on children's education and literacy.</p>\n<h2>About the Role</h2>\n<p class=\"isSelectedEnd\">The<span class=\"Apple-converted-space\">&nbsp;</span><strong>Senior Software Engineer, Full-Stack</strong><span class=\"Apple-converted-space\">&nbsp;</span>owns features end-to-end across Epic's web application -- Angular front-end, PHP/Symfony and Go services, MySQL -- and helps raise the engineering bar for the team. We hire for engineering strength over experience with any specific stack; strong engineers ramp quickly on ours.</p>\n<p class=\"isSelectedEnd\">This is a fully remote,<span class=\"Apple-converted-space\">&nbsp;</span><strong>India</strong>-based role, requiring close collaboration with a global engineering team that has members in the US, India and China.</p>\n<h2>What You'll Do</h2>\n<ul data-spread=\"false\">\n<li>Design and ship features end-to-end across the full stack, from spec to production.</li>\n<li>Make sound decisions on architecture, data modeling, and API design; document trade-offs and align stakeholders.</li>\n<li>Drive code quality through code review and testing across front-end and back-end.</li>\n<li>Mentor junior and mid-level engineers through code review and pairing.</li>\n<li>Lead technical design reviews, RFCs, and architecture discussions.</li>\n<li>Use AI-assisted development tools to accelerate delivery,",
         "application_url": "https://job-boards.greenhouse.io/epickids/jobs/7866414003",
         "date_posted": null,
-        "scraped_at": "2026-12-20T09:05:43.665691",
+        "scraped_at": "2026-12-21T10:01:20.468115",
         "source": "ats_api",
         "extraction_verified": true,
         "reviewer_notes": "",
@@ -144,7 +60,7 @@
             "CONTENT_ANGULAR",
             "TITLE_STACK"
         ],
-        "rank": 7
+        "rank": 3
     },
     {
         "company_name": "Encora",
@@ -155,7 +71,7 @@
         "description_text": "<p>Job Title: L2/L3 Support Engineer</p>\n<p>Key Skills: <span data-teams=\"true\">Production Support, Java 8+ or C, C++, or Angular and experience with one of the following scripting languages, Shell script, Perl, JavaScript, or Python</span></p>\n<p>Experience: 5+ years</p>\n<p>Location Mexico City or Guadalajara</p>\n<p>Mode: Hybrid</p>\n<p>We at Coforge are hiring Position (22655) with the following skill set.</p>\n<p><span data-olk-copy-source=\"MessageBody\">As a Production Management Specialist you will play a critical role in supporting the Firm various business functions through effective management of technologies and systems.</span></p>\n<h2 class=\"PDq2pG_selectionAnchorContainer\" data-section-id=\"1ldhfdb\" data-start=\"843\" data-end=\"866\"><strong data-start=\"846\" data-end=\"866\">Responsibilities</strong></h2>\n<ul type=\"disc\">\n<li class=\"x_x_MsoNormal\"><span data-olk-copy-source=\"MessageBody\">Collaborate with team members to analyze and resolve application issues.</span></li>\n<li class=\"x_x_MsoNormal\">Identify defects, discrepancies, and trends through code debugging and log analysis.</li>\n<li class=\"x_x_MsoNormal\">Manage incidents and communicate effectively with users, application owners, and senior stakeholders.</li>\n<li class=\"x_x_MsoNormal\">Enhance application stability and performance by identifying patterns and advising on permanent fixes.</li>\n<li class=\"x_x_MsoNormal\">Utilize tools developed by the Engineering team to automate failure responses and monitor production health.</li>\n<li class=\"x_x_MsoNormal\">Identify and automate alerts and processes in collaboration with theEngineering team.</li>\n<li class=\"x_x_MsoNormal\">Challenge existing application setups and suggest improvements for stability.</li>\n<li class=\"x_x_MsoNormal\">Participate actively in the Change Management process to manage production risks.</li>\n<li class=\"x_x_MsoNormal\">Develop and improve run books to minimize operational errors and enhance efficiency.</li>\n<li class=\"x_x_MsoNormal\">Create r",
         "application_url": "https://job-boards.greenhouse.io/encora10/jobs/5201109007",
         "date_posted": null,
-        "scraped_at": "2026-12-20T09:33:16.980981",
+        "scraped_at": "2026-12-21T10:30:55.840853",
         "source": "ats_api",
         "extraction_verified": true,
         "reviewer_notes": "",
@@ -165,7 +81,7 @@
             "CONTENT_ANGULAR",
             "TITLE_STACK"
         ],
-        "rank": 8
+        "rank": 4
     },
     {
         "company_name": "Encora",
@@ -176,7 +92,7 @@
         "description_text": "<p></p>\n<p><strong>Job Title:</strong> Mid Full Stack Developer<br><strong>Key Skills:</strong> Java 11, Spring Boot 2, Microservices, REST APIs, Angular, Oracle, MongoDB, Apache Kafka, Kubernetes, CI/CD<br><strong>Experience:</strong> 3\u20135 YOE<br><strong>Location:</strong> San Jos\u00e9, Costa Rica<br><strong>Mode:</strong> Hybrid \u2013 2\u20133 days per week on-site</p>\n<p>We at Coforge are hiring Mid Full Stack Developer (#006fu00000QeELXAA3-14) with the following skill set.</p>\n<p><strong>Key Responsibilities</strong></p>\n<ul>\n<li>\n<p>Design, develop, and maintain backend services using Java 11, Spring Boot 2, and microservices architecture.</p>\n</li>\n<li>\n<p>Develop secure REST APIs and collaborate with frontend developers to integrate user-facing solutions using Angular or modern component-based frameworks.</p>\n</li>\n<li>\n<p>Manage and optimize Oracle relational databases and MongoDB NoSQL databases, while using Apache Kafka for real-time event streaming.</p>\n</li>\n<li>\n<p>Support CI/CD processes and Kubernetes-based containerized environments while applying software development and digital commerce best practices.</p>\n</li>\n</ul>\n<p><strong>Required Skills &amp; Qualifications</strong></p>\n<ul>\n<li>\n<p>3\u20135 years of relevant software development experience.</p>\n</li>\n<li>\n<p>Bachelor\u2019s degree in Computer Science, Engineering, or a related field.</p>\n</li>\n<li>\n<p>Strong proficiency in Java 11 and Spring Boot 2.</p>\n</li>\n<li>\n<p>Hands-on experience with microservices architecture.</p>\n</li>\n<li>\n<p>Strong knowledge of secure REST APIs.</p>\n</li>\n<li>\n<p>Frontend development experience with Angular or a modern component-based UI framework.</p>\n</li>\n<li>\n<p>Experience with Oracle relational databases and MongoDB NoSQL databases.</p>\n</li>\n<li>\n<p>Experience with Apache Kafka for real-time data processing.</p>\n</li>\n<li>\n<p>Knowledge of CI/CD practices and tools, including Git and Kubernetes.</p>\n</li>\n<li>\n<p>Strong problem-solving, attention to detail, communication, and tea",
         "application_url": "https://job-boards.greenhouse.io/encora10/jobs/5272043007",
         "date_posted": null,
-        "scraped_at": "2026-12-20T09:33:16.986207",
+        "scraped_at": "2026-12-21T10:30:55.846432",
         "source": "ats_api",
         "extraction_verified": true,
         "reviewer_notes": "",
@@ -186,7 +102,7 @@
             "CONTENT_ANGULAR",
             "TITLE_STACK"
         ],
-        "rank": 9
+        "rank": 5
     },
     {
         "company_name": "Encora",
@@ -197,7 +113,7 @@
         "description_text": "<p><strong>Job Title:</strong> Senior Full Stack Developer<br><strong>Key Skills:</strong> Java 11, Spring Boot 2, Microservices, REST APIs, Angular, Oracle, MongoDB, Apache Kafka, Kubernetes, CI/CD<br><strong>Experience:</strong> 7+ YOE<br><strong>Location:</strong> San Jos\u00e9, Costa Rica<br><strong>Mode:</strong> Hybrid \u2013 4 days per week on-site</p>\n<p>We at Coforge are hiring Senior Full Stack Developer (#006fu00000QeELXAA3-7) with the following skill set.</p>\n<p><strong>Key Responsibilities</strong></p>\n<ul>\n<li>\n<p>Design, develop, and maintain secure backend services using Java 11, Spring Boot 2, and microservices architecture.</p>\n</li>\n<li>\n<p>Design and implement secure REST APIs and collaborate with frontend developers to integrate user-facing solutions using Angular or modern component-based frameworks.</p>\n</li>\n<li>\n<p>Manage and optimize Oracle relational databases and MongoDB NoSQL databases, while implementing Apache Kafka for real-time event streaming.</p>\n</li>\n<li>\n<p>Support CI/CD processes and Kubernetes-based deployments while applying software development and digital commerce best practices.</p>\n</li>\n</ul>\n<p><strong>Required Skills &amp; Qualifications</strong></p>\n<ul>\n<li>\n<p>7+ years of relevant software development experience.</p>\n</li>\n<li>\n<p>Bachelor\u2019s degree in Computer Science, Engineering, or a related field.</p>\n</li>\n<li>\n<p>Strong proficiency in Java 11 and Spring Boot 2.</p>\n</li>\n<li>\n<p>Hands-on experience with microservices architecture.</p>\n</li>\n<li>\n<p>Strong knowledge of designing and implementing secure REST APIs.</p>\n</li>\n<li>\n<p>Frontend development experience with Angular or a modern component-based UI framework.</p>\n</li>\n<li>\n<p>Experience with Oracle relational databases and MongoDB NoSQL databases.</p>\n</li>\n<li>\n<p>Experience with Apache Kafka for event streaming and real-time data processing.</p>\n</li>\n<li>\n<p>Knowledge of CI/CD practices and tools, including Git and Kubernetes.</p>\n</li>\n<li>\n<p>Strong problem-",
         "application_url": "https://job-boards.greenhouse.io/encora10/jobs/5269762007",
         "date_posted": null,
-        "scraped_at": "2026-12-20T09:33:17.020185",
+        "scraped_at": "2026-12-21T10:30:55.881327",
         "source": "ats_api",
         "extraction_verified": true,
         "reviewer_notes": "",
@@ -207,7 +123,7 @@
             "CONTENT_ANGULAR",
             "TITLE_STACK"
         ],
-        "rank": 10
+        "rank": 6
     },
     {
         "company_name": "Encora",
@@ -218,7 +134,7 @@
         "description_text": "<p><strong>Dear Applicant,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong></p>\n<p>Greetings from Encora Innovation Labs! A Leading SaaS Technology Product Engineering Company!</p>\n<p>Please find the below detailed job description and the company profile for your better understanding.</p>\n<p><strong>Position: Senior UI Developer</strong></p>\n<p><strong>Experience: 7 to 10 years</strong></p>\n<p><strong>Job Location:&nbsp; Bangalore</strong></p>\n<p><strong>Position Type: Full time</strong></p>\n<p><strong>Qualification: Any graduate</strong></p>\n<p><strong>Job Summary&nbsp;</strong></p>\n<p>We are seeking a talented and experienced Senior Full-Stack Angular Engineer to join our dynamic development team. As a Senior Engineer, you will play a crucial role in designing, implementing, and maintaining high-quality web applications using Angular, AWS Amplify, and other modern technologies. The ideal candidate should be proficient in Angular, AWS services, Git workflows, REST interfaces, Firebase, HTML, CSS, Github, unit testing, and Typescript. If you are passionate about crafting exceptional user experiences and solving complex technical challenges, we invite you to apply.</p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Collaborate with cross-functional teams, including designers, product managers, and backend developers, to deliver robust and user-friendly web</li>\n<li>Lead the development and maintenance of frontend components using Angular, ensuring high performance, responsiveness, and optimal user</li>\n<li>Implement frontend interfaces that interact seamlessly with RESTful APIs and integrate with backend</li>\n<li>Utilize AWS Amplify to develop, deploy, and manage cloud-based applications, leveraging various AWS services as</li>\n<li>Devel",
         "application_url": "https://job-boards.greenhouse.io/encora10/jobs/4080638007",
         "date_posted": null,
-        "scraped_at": "2026-12-20T09:33:17.048513",
+        "scraped_at": "2026-12-21T10:30:55.910184",
         "source": "ats_api",
         "extraction_verified": true,
         "reviewer_notes": "",
@@ -228,6 +144,6 @@
             "CONTENT_ANGULAR",
             "TITLE_STACK"
         ],
-        "rank": 11
+        "rank": 7
     }
 ]
